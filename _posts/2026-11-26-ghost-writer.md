@@ -73,3 +73,6 @@ Enterprise buyers are shifting their evaluation criteria. They are moving past d
 Great product design in this era does not hide the machine behind seamless magic. It makes the boundary between human intent and machine execution unmistakable.
 
 Look at your own product today. If an AI agent makes a mistake in a customer’s workspace tomorrow, can your logs tell them which agent acted, what data it touched, and who asked it to run?
+
+**Source:** [Clear visibility into agent activity in Confluence.](https://community.atlassian.com/release-notes/2lkssTr4SdQsFMT5pHMkkj)
+[Page history: Identify human and AI edits.](https://community.atlassian.com/release-notes/5JbfT1BswIuRpaunOnO0mr)
